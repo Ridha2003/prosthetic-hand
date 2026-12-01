@@ -8,6 +8,15 @@ pull the finger tendons. Force sensors in the fingertips and vibration motors on
 in to give grip feedback.
 
 <p align="center">
+  <img src="docs/hand_photo.jpg" width="38%" alt="The assembled prosthetic hand and forearm">
+  &nbsp;
+  <a href="docs/videos/emg_hand_demo.mp4"><img src="docs/videos/emg_hand_demo_preview.jpg" width="38%" alt="Demo video: the hand driven by EMG electrodes on the forearm (click to play)"></a>
+</p>
+<p align="center"><sub>Left: the assembled hand. Right: demo video, the hand driven by EMG electrodes on the forearm (click to play).</sub></p>
+
+## Power budget
+
+<p align="center">
   <img src="docs/power_tree.jpg" width="70%" alt="Power distribution budget">
 </p>
 
