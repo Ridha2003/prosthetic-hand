@@ -1,0 +1,122 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram name="Page-1" id="0">
+    <mxGraphModel dx="1114" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Graphical User Interface (GUI)" style="rounded=1;fillColor=#d3e5ff;" parent="1" vertex="1">
+          <mxGeometry x="30" y="20" width="300" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="EMG Signal Graphs Display" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="30" y="80" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Manual Control Panel" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="200" y="80" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Application Logic &amp; Event Manager" style="rounded=1;fillColor=#ffe6cc;" parent="1" vertex="1">
+          <mxGeometry x="90" y="140" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Signal Processing &amp; Command Dispatcher" style="rounded=1;fillColor=#e6ffe6;" parent="1" vertex="1">
+          <mxGeometry x="70" y="200" width="280" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="EMG Preprocessor" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="20" y="260" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Command Mapper" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="140" y="260" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Feedback" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="270" y="260" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Hardware Interface &amp; Serial Manager" style="rounded=1;fillColor=#f0f0f0;" parent="1" vertex="1">
+          <mxGeometry x="60" y="320" width="300" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="EMG Reader" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="80" y="380" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Servo Controller" style="rounded=1;fillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="220" y="380" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="13" style="endArrow=block;" parent="1" source="3" target="5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" style="endArrow=block;" parent="1" source="4" target="5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" style="endArrow=block;" parent="1" source="5" target="6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" style="endArrow=block;" parent="1" source="6" target="7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" style="endArrow=block;" parent="1" source="6" target="8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" style="endArrow=block;" parent="1" source="6" target="9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" style="endArrow=block;" parent="1" source="6" target="10" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" style="endArrow=block;" parent="1" source="10" target="11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" style="endArrow=block;" parent="1" source="10" target="12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-21" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="15" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-23" value="Frontend layer" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="25" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-24" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="aM_96DQIWRd4DwME0dT9-21" target="2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="300" as="sourcePoint" />
+            <mxPoint x="350" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-25" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="140" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-26" value="Logic Layer" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="430" y="145" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-27" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="aM_96DQIWRd4DwME0dT9-25" target="5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="300" as="sourcePoint" />
+            <mxPoint x="350" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-28" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="200" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-29" value="Processing Layer" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="444" y="205" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-30" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="aM_96DQIWRd4DwME0dT9-28" target="6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="170" as="sourcePoint" />
+            <mxPoint x="340" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-31" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="310" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-32" value="Hardware Abstraction Layer" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="460" y="325" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aM_96DQIWRd4DwME0dT9-34" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="aM_96DQIWRd4DwME0dT9-31" target="10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="424" y="230" as="sourcePoint" />
+            <mxPoint x="360" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
